@@ -1,0 +1,25 @@
+{
+  "name": "Whey Strawberry Editorial",
+  "tokens": {
+    "colors": {
+      "berry": "#b51646",
+      "berryDeep": "#750b32",
+      "shake": "#ef9fb6",
+      "cream": "#fff8ee",
+      "ink": "#27101b",
+      "leaf": "#b9d971"
+    },
+    "displayFont": "Barlow Condensed",
+    "scriptFont": "Caveat"
+  },
+  "decisions": [
+    "Use a fictional strawberry whey brand so the portfolio piece is clearly original.",
+    "The product tub remains the visual anchor and travels through a four-step scroll story.",
+    "Use fruit-and-dairy colors with one leaf-green comparison section for contrast.",
+    "The hero uses restrained cursor parallax: the tub tilts, rings counter-move, and nutritional bubbles repel from the pointer before returning with inertia.",
+    "Replace the simulated checkout with an editorial payment-method cloud localized for Argentina; payment circles float continuously and repel from the pointer.",
+    "Replace the generic nutrition introduction with an asymmetric recipe lab: one large shake card and two supporting combinations, each using layered cursor tilt and image parallax.",
+    "Flavour cards use ingredient-specific full-bleed photography with individual color tints; imagery zooms on hover while typography stays anchored.",
+    "Each sticky benefit chapter crossfades to a matching photograph and updates the product label image; reusable transparent strawberry cutouts drift at different depths around the scene."
+  ]
+}
