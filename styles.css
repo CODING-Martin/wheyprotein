@@ -668,6 +668,46 @@ th { font-size: 15px; }
   .footer { grid-template-columns: 1fr; padding: 50px 25px; }
 }
 
+/* Keep the hero controls and artwork in separate vertical zones on phones. */
+@media (max-width: 560px) {
+  .nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    padding: 16px 20px;
+  }
+  .socials { gap: 8px; }
+  .socials a { width: 30px; height: 30px; }
+  .language-toggle {
+    top: 56px;
+    width: 70px;
+    height: 32px;
+  }
+  .language-knob { width: 24px; height: 24px; }
+  .language-toggle.is-en .language-knob { transform: translateX(35px); }
+  .shop-pill {
+    width: 42px;
+    height: 42px;
+    justify-content: center;
+    padding: 3px;
+  }
+  .shop-pill > span:last-child { display: none; }
+  .shop-pill .arrow-dot { width: 34px; height: 34px; }
+
+  .stage { min-height: 900px; padding: 1px 20px 70px; }
+  .stage > .wordmark {
+    margin-top: 145px;
+    font-size: clamp(105px, 31vw, 148px);
+    line-height: .62;
+  }
+  .stage > .buy { top: 29%; left: 20px; }
+  .stage-art { inset: 0; }
+  .ring { top: 39%; width: 94vw; }
+  .tub { top: 37%; width: min(260px, 70vw); }
+  .stats { right: 10px; bottom: 52px; }
+  .stage-lead { bottom: 20px; width: 46%; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
